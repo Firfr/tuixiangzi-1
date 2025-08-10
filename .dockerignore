@@ -1,0 +1,12 @@
+# 排除所有文件和目录
+*
+
+# 允许 index.html
+!index.html
+
+# 允许 js 目录（及其内容）
+!js/
+
+# 允许 images 目录（及其内容）
+!images/
+
